@@ -9,6 +9,13 @@
   ![License](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)
 </div>
 
+## 📸 Screenshot
+
+<div align="center">
+  <img src="./docs/preview.png" alt="Supply Chain Command Center" width="100%"/>
+  <p><em>Supply Chain Command Center — KPIs ao vivo, alertas e scorecard de fornecedores</em></p>
+</div>
+
 ## ✨ Features
 - 📡 **Live KPI Monitoring** — 6 supply chain KPIs updating every 3 seconds (simulated real-time)
 - 🚨 **Alert System** — CRITICAL/WARNING/INFO alerts with one-click dismiss
